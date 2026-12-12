@@ -44,7 +44,7 @@ A suíte de testes foi executada com sucesso:
 
 - JDK 17 ou superior.
 - Git.
-- IDE de sua preferência.
+- IDE: IteliJ.
 
 ### Clonar o repositório
 
